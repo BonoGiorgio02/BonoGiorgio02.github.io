@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giorgio Bono | Data Scientist & Engineer</title>
+    <meta name="description" content="Portfolio of Giorgio Bono, Data Science & Engineering Student at Politecnico di Torino, CentraleSupélec, and Université de Lorraine.">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Merriweather:wght@300;400;700;900&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Merriweather', 'serif'],
+                    },
+                    colors: {
+                        primary: '#2563eb', // Academic Blue
+                        secondary: '#1e293b', 
+                        accent: '#3b82f6',
+                        background: '#f8fafc',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #f1f1f1; }
+        ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+    </style>
+</head>
+<body class="bg-background text-slate-700 antialiased leading-relaxed">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full bg-white/90 backdrop-blur-sm shadow-sm z-50 border-b border-slate-100">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="#" class="font-serif font-bold text-xl text-slate-900 tracking-tight">Giorgio <span class="font-medium text-slate-1000"></span>Bono</span></a>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#about" class="text-sm font-medium text-slate-600 hover:text-primary transition-colors">About</a>
+                    <a href="#education" class="text-sm font-medium text-slate-600 hover:text-primary transition-colors">Education</a>
+                    <a href="#skills" class="text-sm font-medium text-slate-600 hover:text-primary transition-colors">Skills</a>
+                    <a href="#projects" class="text-sm font-medium text-slate-600 hover:text-primary transition-colors">Projects</a>
+                    <a href="#interests" class="text-sm font-medium text-slate-600 hover:text-primary transition-colors">Interests</a>
+                </div>
+                <div class="md:hidden">
+                    <a href="#contact" class="text-slate-600 hover:text-primary"><i class="fa-solid fa-envelope"></i></a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="about" class="pt-32 pb-20 lg:pt-48 lg:pb-32 px-4 bg-white">
+        <div class="max-w-4xl mx-auto text-center">
+            <div class="mb-8 relative inline-block">
+                <div class="absolute inset-0 bg-primary/10 rounded-full blur-xl transform translate-y-4"></div>
+                <img src="https://placehold.co/180x180/2563eb/ffffff?text=GB" alt="Giorgio Bono" class="relative w-40 h-40 rounded-full border-4 border-white shadow-2xl object-cover mx-auto">
+            </div>
+            
+            <h1 class="font-serif text-4xl md:text-5xl lg:text-6xl font-bold text-slate-900 mb-6 tracking-tight">
+                Giorgio Bono
+            </h1>
+            <p class="text-xl md:text-2xl text-slate-500 font-light mb-8 max-w-3xl mx-auto">
+                Data Science & Engineering Student at <span class="font-medium text-slate-800">Politecnico di Torino</span>. <br>
+                Erasmus student at <span class="font-medium text-slate-800">CentraleSupélec</span> & <span class="font-medium text-slate-800">Université de Lorraine</span>.
+            </p>
+            
+            <div class="flex justify-center space-x-6 mb-12">
+                <a href="mailto:bono.giorgio.02@gmail.com" aria-label="Email" class="group relative inline-flex items-center justify-center w-12 h-12 rounded-full bg-slate-50 text-slate-600 hover:bg-primary hover:text-white transition-all duration-300 shadow-sm hover:shadow-md">
+                    <i class="fa-solid fa-envelope text-xl"></i>
+                    <span class="absolute -bottom-8 opacity-0 group-hover:opacity-100 text-xs font-medium text-slate-500 transition-opacity whitespace-nowrap">Email</span>
+                </a>
+                <a href="https://github.com/BonoGiorgio02" target="_blank" aria-label="GitHub" class="group relative inline-flex items-center justify-center w-12 h-12 rounded-full bg-slate-50 text-slate-600 hover:bg-[#333] hover:text-white transition-all duration-300 shadow-sm hover:shadow-md">
+                    <i class="fa-brands fa-github text-xl"></i>
+                    <span class="absolute -bottom-8 opacity-0 group-hover:opacity-100 text-xs font-medium text-slate-500 transition-opacity whitespace-nowrap">GitHub</span>
+                </a>
+                <a href="https://www.linkedin.com/in/giorgio-bono-b3a4a7328/" target="_blank" aria-label="LinkedIn" class="group relative inline-flex items-center justify-center w-12 h-12 rounded-full bg-slate-50 text-slate-600 hover:bg-[#0077b5] hover:text-white transition-all duration-300 shadow-sm hover:shadow-md">
+                    <i class="fa-brands fa-linkedin-in text-xl"></i>
+                    <span class="absolute -bottom-8 opacity-0 group-hover:opacity-100 text-xs font-medium text-slate-500 transition-opacity whitespace-nowrap">LinkedIn</span>
+                </a>
+            </div>
+
+            <div class="flex justify-center gap-4">
+                <a href="#projects" class="px-8 py-3 rounded-full bg-slate-900 text-white font-medium hover:bg-primary transition-colors shadow-lg shadow-primary/20">View My Work</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Education Section -->
+    <section id="education" class="py-20 bg-background border-t border-slate-200">
+        <div class="max-w-5xl mx-auto px-4">
+            <h2 class="font-serif text-3xl font-bold text-slate-900 mb-12 text-center">Academic Journey</h2>
+            
+            <div class="space-y-8">
+                
+                <!-- CentraleSupélec -->
+                <div class="bg-white rounded-2xl p-8 shadow-sm border border-slate-100 flex flex-col md:flex-row gap-6 items-start relative overflow-hidden">
+                    <div class="absolute top-0 left-0 w-1 h-full bg-green-600"></div>
+                    <div class="w-16 h-16 bg-green-50 rounded-xl flex items-center justify-center flex-shrink-0 text-green-600">
+                        <i class="fa-solid fa-landmark text-2xl"></i>
+                    </div>
+                    <div class="flex-1">
+                        <div class="flex flex-col md:flex-row md:justify-between md:items-center mb-2">
+                            <h3 class="text-xl font-bold text-slate-900">Erasmus Student</h3>
+                            <span class="text-sm font-semibold text-green-600 bg-green-50 px-3 py-1 rounded-full">2025 - Present</span>
+                        </div>
+                        <p class="text-slate-700 font-medium mb-4">CentraleSupélec (France)</p>
+                        
+                        <div class="mb-4">
+                            <h4 class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-2">Key Coursework</h4>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="px-2 py-1 bg-green-50 border border-green-200 rounded text-xs text-green-600 font-medium">Deep Learning</span>
+                                <span class="px-2 py-1 bg-green-50 border border-green-200 rounded text-xs text-green-600 font-medium">Reinforcement Learning</span>
+                                <span class="px-2 py-1 bg-green-50 border border-green-200 rounded text-xs text-green-600 font-medium">Deep Natural Language Processing</span>
+                                <span class="px-2 py-1 bg-green-50 border border-green-200 rounded text-xs text-green-600 font-medium">GPU Programming</span>
+                                <span class="px-2 py-1 bg-slate-50 border border-slate-200 rounded text-xs text-slate-600">Statistical Models</span>
+                                <span class="px-2 py-1 bg-slate-50 border border-slate-200 rounded text-xs text-slate-600">Advanced C++</span>
+                                <span class="px-2 py-1 bg-slate-50 border border-slate-200 rounded text-xs text-slate-600">Software Engineering</span>
+                            </div>
+                        </div>
+                        <p class="text-sm text-slate-600"><span class="font-semibold">Project:</span> Research on Reinforcement Learning: Multi-SOM Architectures.</p>
+                    </div>
+                </div>
+
+                <!-- Université de Lorraine -->
+                <div class="bg-white rounded-2xl p-8 shadow-sm border border-slate-100 flex flex-col md:flex-row gap-6 items-start relative overflow-hidden">
+                    <div class="absolute top-0 left-0 w-1 h-full bg-yellow-500"></div>
+                    <div class="w-16 h-16 bg-yellow-50 rounded-xl flex items-center justify-center flex-shrink-0 text-yellow-600">
+                        <i class="fa-solid fa-robot text-2xl"></i>
+                    </div>
+                    <div class="flex-1">
+                        <div class="flex flex-col md:flex-row md:justify-between md:items-center mb-2">
+                            <h3 class="text-xl font-bold text-slate-900">M2 Artificial Intelligence and its Applications in Vision and Robotics (IA2VR)</h3>
+                            <span class="text-sm font-semibold text-yellow-600 bg-yellow-50 px-3 py-1 rounded-full">2025 - Present</span>
+                        </div>
+                        <p class="text-slate-700 font-medium mb-4">Université de Lorraine (France)</p>
+                        
+                        <div class="mb-4">
+                            <h4 class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-2">Key Coursework</h4>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="px-2 py-1 bg-yellow-50 border border-yellow-400 rounded text-xs text-yellow-600 font-medium">Robotics Planning & Control</span>
+                                <span class="px-2 py-1 bg-yellow-50 border border-yellow-400 rounded text-xs text-yellow-600 font-medium">Image Processing</span>
+                                <span class="px-2 py-1 bg-yellow-50 border border-yellow-400 rounded text-xs text-yellow-600 font-medium">AR & Geometric Vision</span>
+                                <span class="px-2 py-1 bg-slate-50 border border-slate-200 rounded text-xs text-slate-600">SW Engineering for AI/Robotics</span>
+                                <span class="px-2 py-1 bg-slate-50 border border-slate-200 rounded text-xs text-slate-600">Interactive Robotics</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Politecnico di Torino (Master) -->
+                <div class="bg-white rounded-2xl p-8 shadow-sm border border-slate-100 flex flex-col md:flex-row gap-6 items-start relative overflow-hidden">
+                    <div class="absolute top-0 left-0 w-1 h-full bg-primary"></div>
+                    <div class="w-16 h-16 bg-blue-50 rounded-xl flex items-center justify-center flex-shrink-0 text-primary">
+                        <i class="fa-solid fa-graduation-cap text-2xl"></i>
+                    </div>
+                    <div class="flex-1">
+                        <div class="flex flex-col md:flex-row md:justify-between md:items-center mb-2">
+                            <h3 class="text-xl font-bold text-slate-900">M.Sc. in Data Science and Engineering</h3>
+                            <span class="text-sm font-semibold text-primary bg-blue-50 px-3 py-1 rounded-full">2024 - Present</span>
+                        </div>
+                        <p class="text-slate-700 font-medium mb-4">Politecnico di Torino (Italy)</p>
+                        
+                        <!-- Courses -->
+                        <div class="mb-6">
+                            <h4 class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-2">Key Coursework</h4>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="px-2 py-1 bg-blue-50 border border-blue-200 rounded text-xs text-blue-800 font-medium">Machine Learning & Deep Learning</span>
+                                <span class="px-2 py-1 bg-blue-50 border border-blue-200 rounded text-xs text-blue-800 font-medium">Data Science Lab</span>
+                                <span class="px-2 py-1 bg-slate-50 border border-slate-200 rounded text-xs text-slate-600">Mathematics for ML</span>
+                                <span class="px-2 py-1 bg-slate-50 border border-slate-200 rounded text-xs text-slate-600">Big Data</span>
+                                <span class="px-2 py-1 bg-slate-50 border border-slate-200 rounded text-xs text-slate-600">Stochastic & Numerical Optimization</span>
+                            </div>
+                        </div>
+
+                        <!-- Academic Projects List -->
+                        <div>
+                            <h4 class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-2">Academic Projects</h4>
+                            <ul class="grid md:grid-cols-2 gap-x-4 gap-y-1 text-sm text-slate-600 list-disc list-inside">
+                                <li>Machine Learning for Age Detection</li>
+                                <li>AI Driven Dynamic Pricing Model</li>
+                                <li>6D Pose Estimation</li>
+                                <li>Unsupervised Learning & Spectral Clustering</li>
+                                <li>Face Recognition Systems</li>
+                                <li>Dimensionality Reduction for Profiling</li>
+                                <li>Deep Learning for Numerical Optimization</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Politecnico di Torino (Bachelor) -->
+                <div class="bg-white rounded-2xl p-8 shadow-sm border border-slate-100 flex flex-col md:flex-row gap-6 items-start relative overflow-hidden">
+                    <div class="absolute top-0 left-0 w-1 h-full bg-slate-400"></div>
+                    <div class="w-16 h-16 bg-slate-100 rounded-xl flex items-center justify-center flex-shrink-0 text-slate-500">
+                        <i class="fa-solid fa-book text-2xl"></i>
+                    </div>
+                    <div class="flex-1">
+                        <div class="flex flex-col md:flex-row md:justify-between md:items-center mb-2">
+                            <h3 class="text-xl font-bold text-slate-900">B.Sc. in Computer Engineering</h3>
+                            <span class="text-sm font-semibold text-slate-500 bg-slate-100 px-3 py-1 rounded-full">Graduated</span>
+                        </div>
+                        <p class="text-slate-700 font-medium mb-4">Politecnico di Torino (Italy)</p>
+                        
+                        <div>
+                            <h4 class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-2">Core Curriculum</h4>
+                            <div class="flex flex-wrap gap-2">
+                                <!-- CS Core -->
+                                <span class="px-2 py-1 bg-slate-50 border border-slate-200 rounded text-xs text-slate-700 font-medium">Algorithms & Data Structures</span>
+                                <span class="px-2 py-1 bg-slate-50 border border-slate-200 rounded text-xs text-slate-700 font-medium">Object Oriented Programming</span>
+                                <span class="px-2 py-1 bg-slate-50 border border-slate-200 rounded text-xs text-slate-700 font-medium">Databases (SQL)</span>
+                                <span class="px-2 py-1 bg-slate-50 border border-slate-200 rounded text-xs text-slate-700 font-medium">C Programming</span>
+                                <span class="px-2 py-1 bg-slate-50 border border-slate-200 rounded text-xs text-slate-600">Computer Architecture</span>
+                                <span class="px-2 py-1 bg-slate-50 border border-slate-200 rounded text-xs text-slate-600">Operating Systems</span>
+                                <span class="px-2 py-1 bg-slate-50 border border-slate-200 rounded text-xs text-slate-600">Systems & Networks</span>
+                                <!-- Math/Physics -->
+                                <span class="px-2 py-1 bg-slate-50 border border-slate-200 rounded text-xs text-slate-600">Probability & Statistics</span>
+                                <span class="px-2 py-1 bg-slate-50 border border-slate-200 rounded text-xs text-slate-600">Linear Algebra</span>
+                                <span class="px-2 py-1 bg-slate-50 border border-slate-200 rounded text-xs text-slate-600">Intro to Quantum Computing</span>
+                                <span class="px-2 py-1 bg-slate-50 border border-slate-200 rounded text-xs text-slate-600">Signal Processing</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 bg-white border-t border-slate-200">
+        <div class="max-w-4xl mx-auto px-4">
+            <h2 class="font-serif text-3xl font-bold text-slate-900 mb-10 text-center">Technical Skills</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                <!-- Skill Group 1 -->
+                <div class="p-6">
+                    <div class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-green-50 text-green-600 mb-4">
+                        <i class="fa-brands fa-python text-xl"></i>
+                    </div>
+                    <h3 class="font-bold mb-3 bg-green-50 text-green-900">Programming</h3>
+                    <ul class="text-slate-600 space-y-2 text-sm">
+                        <li>Python</li>
+                        <li>C / C++</li>
+                        <li>ROS2</li>
+                        <li>MATLAB</li>
+                        <li>SQL / NoSQL / Spark</li>
+                        <li>Java / Kafka</li>
+                        <li>Git / Docker</li>
+                        <li>GPU Programming</li>
+                    </ul>
+                </div>
+                <!-- Skill Group 2 -->
+                <div class="p-6 border-l border-r border-slate-100">
+                    <div class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-blue-50 text-blue-600 mb-4">
+                        <i class="fa-solid fa-brain text-xl"></i>
+                    </div>
+                    <h3 class="font-bold bg-blue-50 text-blue-900 mb-3">Machine Learning</h3>
+                    <ul class="text-slate-600 space-y-2 text-sm">
+                        <li>Deep Learning (PyTorch)</li>
+                        <li>Scikit-learn</li>
+                        <li>OpenCV</li>
+                        <li>NumPy, Pandas, SciPy</li>
+                        <li>Reinforcement Learning</li>
+                        <li>NLP</li>
+                        <li>Computer Vision</li>
+                    </ul>
+                </div>
+                <!-- Skill Group 3 -->
+                <div class="p-6">
+                    <div class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-purple-50 text-purple-600 mb-4">
+                        <i class="fa-solid fa-chart-line text-xl"></i>
+                    </div>
+                    <h3 class="font-bold bg-purple-50 text-purple-900 mb-3">Optimization</h3>
+                    <ul class="text-slate-600 space-y-2 text-sm">
+                        <li>Stochastic Optimization</li>
+                        <li>Gurobi Optimizer</li>
+                        <li>Surface Response Methods</li>
+                        <li>Numerical Optimization</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-24 bg-slate-50 border-t border-slate-200">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="font-serif text-3xl md:text-4xl font-bold text-slate-900 mb-4">Selected Projects</h2>
+                <p class="text-slate-500 max-w-2xl mx-auto">
+                    A curated selection of my most significant projects in Machine Learning, Optimization, and Computer Vision.
+                </p>
+            </div>
+
+            <div class="grid gap-10 md:grid-cols-2 lg:grid-cols-3">
+                
+                <!-- Project 1: Age Detection (The Winner) -->
+                <article class="group bg-white rounded-2xl shadow-sm border border-slate-100 overflow-hidden hover:shadow-xl transition-all duration-300 flex flex-col relative">
+                    <div class="h-2 bg-gradient-to-r from-blue-500 to-indigo-600 z-10 relative"></div>
+                    <div class="h-70 bg-slate-200 w-full object-cover relative">
+                    <div class="relative h-70 w-full overflow-hidden z-0">
+                        <img src="images/Pred.png" alt="Age Detection Project" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    </div>
+                    </div>
+                    <div class="p-8 flex-1">
+                        <div class="flex justify-between items-start mb-4">
+                            <span class="px-3 py-1 text-xs font-semibold bg-blue-50 text-blue-700 rounded-full border border-blue-100">Audio ML</span>
+                            <span class="text-yellow-500" title="Top Performer"><i class="fa-solid fa-trophy"></i></span>
+                        </div>
+                        <h3 class="font-serif text-xl font-bold text-slate-900 mb-3">
+                            <a href="https://github.com/BonoGiorgio02/Machine-Learning-for-Age-Detection" target="_blank" class="hover:text-primary transition-colors">
+                                Age Prediction from Voice
+                            </a>
+                        </h3>
+                        <p class="text-slate-600 text-sm mb-6 leading-relaxed">
+                            Developed a robust ML pipeline to predict speaker age from audio. Implemented custom feature engineering (MFCCs, Spectral Centroid) and achieved class-best performance.
+                        </p>
+                        <div class="mb-6">
+                            <p class="text-sm font-medium text-slate-800 bg-slate-50 p-2 rounded border border-slate-100">
+                                🏆 Best Class Performance: <span class="text-green-600 font-bold">RMSE 9.250</span>
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-8 py-4 bg-slate-50 border-t border-slate-100 mt-auto">
+                        <a href="https://github.com/BonoGiorgio02/Machine-Learning-for-Age-Detection" target="_blank" class="text-sm font-semibold text-slate-600 hover:text-primary flex items-center group">
+                            View Code <i class="fa-brands fa-github ml-2"></i>
+                        </a>
+                    </div>
+                    <div class="h-2 bg-gradient-to-r from-blue-500 to-indigo-600"></div>
+                </article>
+
+                <!-- Project 2: Dynamic Pricing -->
+                <article class="bg-white rounded-2xl shadow-sm border border-slate-100 overflow-hidden hover:shadow-xl transition-shadow duration-300 flex flex-col">
+                    <div class="h-2 bg-gradient-to-r from-emerald-400 to-teal-600"></div>
+                    <div class="h-70 bg-slate-200 w-full object-cover relative">
+                        <div class="relative h-70 w-full overflow-hidden z-0">
+                            <img src="images/StochasticOptimization.png" alt="Stochastic Optimization project" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                        </div>
+                    </div>
+                    <div class="p-8 flex-1">
+                        <span class="inline-block px-3 py-1 text-xs font-semibold bg-emerald-50 text-emerald-700 rounded-full border border-emerald-100 mb-4">Optimization</span>
+                        <h3 class="font-serif text-xl font-bold text-slate-900 mb-3">
+                            <a href="#" class="hover:text-primary transition-colors">
+                                Dynamic Pricing (ATO Model)
+                            </a>
+                        </h3>
+                        <p class="text-slate-600 text-sm mb-6 leading-relaxed">
+                            Optimized item pricing in a stochastic Assemble-to-Order system. Utilized the <strong>Surface Response Method</strong> (SRM) to model the Black-Box revenue function.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <span class="text-xs px-2 py-1 bg-slate-100 text-slate-600 rounded">Gurobi</span>
+                            <span class="text-xs px-2 py-1 bg-slate-100 text-slate-600 rounded">Stochastic Opt.</span>
+                        </div>
+                    </div>
+                    <div class="px-8 py-4 bg-slate-50 border-t border-slate-100 mt-auto">
+                        <a href="https://github.com/BonoGiorgio02/AI-Driven-Dynamic-Pricing-Model" class="text-sm font-semibold text-slate-600 hover:text-primary flex items-center group">
+                            View Code <i class="fa-brands fa-github ml-2"></i>
+                        </a>
+                    </div>
+                    <div class="h-2 bg-gradient-to-r from-emerald-400 to-teal-600"></div>
+                </article>
+
+                <!-- Project 3: 6D Pose Estimation -->
+                <article class="bg-white rounded-2xl shadow-sm border border-slate-100 overflow-hidden hover:shadow-xl transition-shadow duration-300 flex flex-col">
+                    <div class="h-2 bg-gradient-to-r from-orange-400 to-red-500"></div>
+                    <div class="h-70 bg-slate-200 w-full object-cover relative">
+                        <div class="relative h-70 w-full overflow-hidden z-0">
+                            <img src="images/6D_Pose.png" alt="Vision project" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                        </div>
+                    </div>
+                    <div class="p-8 flex-1">
+                        <span class="inline-block px-3 py-1 text-xs font-semibold bg-orange-50 text-orange-700 rounded-full border border-orange-100 mb-4">Computer Vision</span>
+                        <h3 class="font-serif text-xl font-bold text-slate-900 mb-3">
+                            <a href="#" class="hover:text-primary transition-colors">
+                                6D Pose Estimation
+                            </a>
+                        </h3>
+                        <p class="text-slate-600 text-sm mb-6 leading-relaxed">
+                            Implemented a deep learning pipeline to estimate the 6D pose (translation + rotation) of objects from RGB-D images for robotic manipulation tasks.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <span class="text-xs px-2 py-1 bg-slate-100 text-slate-600 rounded">PyTorch</span>
+                            <span class="text-xs px-2 py-1 bg-slate-100 text-slate-600 rounded">3D Vision</span>
+                        </div>
+                    </div>
+                    <div class="px-8 py-4 bg-slate-50 border-t border-slate-100 mt-auto">
+                        <a href="https://github.com/BonoGiorgio02/6DPose_Estimation" class="text-sm font-semibold text-slate-600 hover:text-primary flex items-center group">
+                            View Code <i class="fa-brands fa-github ml-2"></i>
+                        </a>
+                    </div>
+                    <div class="h-2 bg-gradient-to-r from-orange-400 to-red-500"></div>
+                </article>
+
+                <!-- Project 4: Deep Learning for Optimization -->
+                <article class="bg-white rounded-2xl shadow-sm border border-slate-100 overflow-hidden hover:shadow-xl transition-shadow duration-300 flex flex-col">
+                    <div class="h-2 bg-gradient-to-r from-indigo-400 to-purple-600"></div>
+                    <div class="h-70 bg-slate-200 w-full object-cover relative">
+                        <div class="relative h-70 w-full overflow-hidden z-0">
+                            <img src="images/Numerical.png" alt="DL optimization project" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                        </div>
+                    </div>
+                    
+                    <div class="p-8 flex-1">
+                        <span class="inline-block px-3 py-1 text-xs font-semibold bg-indigo-50 text-indigo-700 rounded-full border border-indigo-100 mb-4">Research / ML</span>
+                        <h3 class="font-serif text-xl font-bold text-slate-900 mb-3">
+                            <a href="#" class="hover:text-primary transition-colors">
+                                DL for Numerical Optimization
+                            </a>
+                        </h3>
+                        <p class="text-slate-600 text-sm mb-6 leading-relaxed">
+                            Investigated using classical methods like <strong>Newton's</strong> and <strong>Nelder-Mead</strong> for finding optimal points in highly complex, non-convex functions.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <span class="text-xs px-2 py-1 bg-slate-100 text-slate-600 rounded">Nelder-Mead</span>
+                            <span class="text-xs px-2 py-1 bg-slate-100 text-slate-600 rounded">Newton Methods</span>
+                            <span class="text-xs px-2 py-1 bg-slate-100 text-slate-600 rounded">Rosenbrock function</span>
+                        </div>
+                    </div>
+                    <div class="px-8 py-4 bg-slate-50 border-t border-slate-100 mt-auto">
+                        <a href="https://github.com/BonoGiorgio02/Deep-Learning-Numerical-Optimization" class="text-sm font-semibold text-slate-600 hover:text-primary flex items-center group">
+                            View Code <i class="fa-brands fa-github ml-2"></i>
+                        </a>
+                    </div>
+                    <div class="h-2 bg-gradient-to-r from-indigo-400 to-purple-600"></div>
+                </article>
+
+                <!-- Project 5: Behavioral Profiling -->
+                <article class="bg-white rounded-2xl shadow-sm border border-slate-100 overflow-hidden hover:shadow-xl transition-shadow duration-300 flex flex-col">
+                    <div class="h-2 bg-gradient-to-r from-yellow-400 to-amber-500"></div>
+                    <!-- Placeholder for Project Image -->
+                    <div class="h-70 bg-slate-200 w-full object-cover relative">
+                        <div class="relative h-70 w-full overflow-hidden z-0">
+                            <img src="images/PCA_Behavior.png" alt="Data Analysis Project" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                        </div>
+                    </div>
+                    <div class="p-8 flex-1">
+                        <span class="inline-block px-3 py-1 text-xs font-semibold bg-yellow-50 text-yellow-700 rounded-full border border-yellow-100 mb-4">Data Analysis</span>
+                        <h3 class="font-serif text-xl font-bold text-slate-900 mb-3">
+                            <a href="#" class="hover:text-primary transition-colors">
+                                Behavioral Profiling Analysis
+                            </a>
+                        </h3>
+                        <p class="text-slate-600 text-sm mb-6 leading-relaxed">
+                            Applied <strong>PCA</strong> and <strong>k-Means</strong> clustering on survey data to identify distinct psychological archetypes.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <span class="text-xs px-2 py-1 bg-slate-100 text-slate-600 rounded">Unsupervised Learning</span>
+                            <span class="text-xs px-2 py-1 bg-slate-100 text-slate-600 rounded">Pandas</span>
+                            <span class="text-xs px-2 py-1 bg-slate-100 text-slate-600 rounded">PCA</span>
+                            <span class="text-xs px-2 py-1 bg-slate-100 text-slate-600 rounded">K-means</span>
+                        </div>
+                    </div>
+                    <div class="px-8 py-4 bg-slate-50 border-t border-slate-100 mt-auto">
+                        <a href="https://github.com/BonoGiorgio02/Dimensionality-Reduction-for-Behavioral-Profiling" class="text-sm font-semibold text-slate-600 hover:text-primary flex items-center group">
+                            View Code <i class="fa-brands fa-github ml-2"></i>
+                        </a>
+                    </div>
+                    <div class="h-2 bg-gradient-to-r from-yellow-400 to-amber-500"></div>
+                </article>
+
+                <!-- Project 6: Face Recognition -->
+                <article class="bg-white rounded-2xl shadow-sm border border-slate-100 overflow-hidden hover:shadow-xl transition-shadow duration-300 flex flex-col">
+                    <div class="h-2 bg-gradient-to-r from-cyan-400 to-blue-500"></div>
+                    <div class="h-70 bg-slate-200 w-full object-cover relative">
+                        <div class="relative h-70 w-full overflow-hidden z-0">
+                            <img src="images/Face-recognition.png" alt="Face recognition Project" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                        </div>
+                    </div>
+                    <div class="p-8 flex-1">
+                        <span class="inline-block px-3 py-1 text-xs font-semibold bg-cyan-50 text-cyan-700 rounded-full border border-cyan-100 mb-4">Computer Vision</span>
+                        <h3 class="font-serif text-xl font-bold text-slate-900 mb-3">
+                            <a href="#" class="hover:text-primary transition-colors">
+                                Face Recognition Systems
+                            </a>
+                        </h3>
+                        <p class="text-slate-600 text-sm mb-6 leading-relaxed">
+                            Built a facial recognition system using SVD, PCA and KNN.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <span class="text-xs px-2 py-1 bg-slate-100 text-slate-600 rounded">SVD</span>
+                            <span class="text-xs px-2 py-1 bg-slate-100 text-slate-600 rounded">PCA</span>
+                            <span class="text-xs px-2 py-1 bg-slate-100 text-slate-600 rounded">KNN</span>
+                        </div>
+                    </div>
+                    <div class="px-8 py-4 bg-slate-50 border-t border-slate-100 mt-auto">
+                        <a href="https://github.com/BonoGiorgio02/Face-Recognition" class="text-sm font-semibold text-slate-600 hover:text-primary flex items-center group">
+                            View Code <i class="fa-brands fa-github ml-2"></i>
+                        </a>
+                    </div>
+                    <div class="h-2 bg-gradient-to-r from-cyan-400 to-blue-500"></div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Personal Interests Section (New) -->
+    <section id="interests" class="py-20 bg-white border-t border-slate-200">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h2 class="font-serif text-3xl font-bold text-slate-900 mb-10">Beyond the Code</h2>
+            <p class="text-slate-500 mb-12 max-w-2xl mx-auto">
+                When I'm not optimizing algorithms or analyzing data, I enjoy exploring the world and staying active.
+            </p>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <!-- Finance -->
+                <div class="flex flex-col items-center p-4 bg-slate-50 rounded-xl hover:shadow-md transition-shadow">
+                    <div class="w-12 h-12 flex items-center justify-center bg-cyan-100 text-cyan-600 rounded-full mb-4">
+                        <i class="fa-solid fa-chart-line text-xl"></i>
+                    </div>
+                    <h4 class="font-bold text-slate-800">Finance</h4>
+                    <p class="text-xs text-slate-500 mt-1">Market Analysis</p>
+                </div>
+
+                <!-- Sports (Skiing/Hiking) -->
+                <div class="flex flex-col items-center p-4 bg-slate-50 rounded-xl hover:shadow-md transition-shadow">
+                    <div class="w-12 h-12 flex items-center justify-center bg-emerald-100 text-emerald-600 rounded-full mb-4">
+                        <i class="fa-solid fa-person-skiing text-xl"></i>
+                    </div>
+                    <h4 class="font-bold text-slate-800">Mountain Sports</h4>
+                    <p class="text-xs text-slate-500 mt-1">Skiing & Hiking</p>
+                </div>
+
+                <!-- Travel -->
+                <div class="flex flex-col items-center p-4 bg-slate-50 rounded-xl hover:shadow-md transition-shadow">
+                    <div class="w-12 h-12 flex items-center justify-center bg-yellow-100 text-yellow-500 rounded-full mb-4">
+                        <i class="fa-solid fa-plane-departure text-xl"></i>
+                    </div>
+                    <h4 class="font-bold text-slate-800">Travel</h4>
+                    <p class="text-xs text-slate-500 mt-1">Global Explorer</p>
+                </div>
+
+                <!-- Reading -->
+                <div class="flex flex-col items-center p-4 bg-slate-50 rounded-xl hover:shadow-md transition-shadow">
+                    <div class="w-12 h-12 flex items-center justify-center bg-orange-100 text-orange-400 rounded-full mb-4">
+                        <i class="fa-solid fa-book-open text-xl"></i>
+                    </div>
+                    <h4 class="font-bold text-slate-800">Reading</h4>
+                    <p class="text-xs text-slate-500 mt-1">Continuous Learning</p>
+                </div>
+
+                <!-- Puzzles -->
+                <div class="flex flex-col items-center p-4 bg-slate-50 rounded-xl hover:shadow-md transition-shadow">
+                    <div class="w-12 h-12 flex items-center justify-center bg-violet-100 text-violet-500 rounded-full mb-4">
+                        <i class="fa-solid fa-puzzle-piece text-xl"></i>
+                    </div>
+                    <h4 class="font-bold text-slate-800">Puzzles</h4>
+                    <p class="text-xs text-slate-500 mt-1">Problem Solving</p>
+                </div>
+
+                <!-- Music -->
+                <div class="flex flex-col items-center p-4 bg-slate-50 rounded-xl hover:shadow-md transition-shadow">
+                    <div class="w-12 h-12 flex items-center justify-center bg-purple-100 text-purple-500 rounded-full mb-4">
+                        <i class="fa-solid fa-music text-xl"></i>
+                    </div>
+                    <h4 class="font-bold text-slate-800">Music</h4>
+                    <p class="text-xs text-slate-500 mt-1">Relaxation</p>
+                </div>
+
+                <!-- Gym -->
+                <div class="flex flex-col items-center p-4 bg-slate-50 rounded-xl hover:shadow-md transition-shadow">
+                    <div class="w-12 h-12 flex items-center justify-center bg-[#CFD8DC] text-gray-600 rounded-full mb-4">
+                        <i class="fa-solid fa-dumbbell text-xl"></i>
+                    </div>
+                    <h4 class="font-bold text-slate-800">Gym</h4>
+                    <p class="text-xs text-slate-500 mt-1">Fitness</p>
+                </div>
+
+                <!-- Other Sports -->
+                <div class="flex flex-col items-center p-4 bg-slate-50 rounded-xl hover:shadow-md transition-shadow">
+                    <div class="w-12 h-12 flex items-center justify-center bg-[#D7CCC8] text-[#795548] rounded-full mb-4">
+                        <i class="fa-solid fa-table-tennis-paddle-ball text-xl"></i>
+                    </div>
+                    <h4 class="font-bold text-slate-800">Other Sports</h4>
+                    <p class="text-xs text-slate-500 mt-1">Football & Table Tennis</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="bg-white border-t border-slate-200 pt-16 pb-8">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h2 class="font-serif text-2xl font-bold text-slate-900 mb-6">Let's Connect</h2>
+            <p class="text-slate-500 mb-8 max-w-lg mx-auto">
+                I'm always open to discussing new projects, research opportunities, or innovative ideas in Data Science.
+            </p>
+            
+            <div class="flex justify-center space-x-8 mb-12">
+                <a href="mailto:bono.giorgio.02@gmail.com" class="text-slate-400 hover:text-primary transition-colors text-2xl"><i class="fa-solid fa-envelope"></i></a>
+                <a href="https://github.com/BonoGiorgio02" target="_blank" class="text-slate-400 hover:text-slate-900 transition-colors text-2xl"><i class="fa-brands fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/giorgio-bono-b3a4a7328/" target="_blank" class="text-slate-400 hover:text-[#0077b5] transition-colors text-2xl"><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+
+            <div class="border-t border-slate-100 pt-8">
+                <p class="text-sm text-slate-400">
+                    &copy; 2025 Giorgio Bono. All rights reserved. <br>
+                    Built with <a href="https://tailwindcss.com" target="_blank" class="hover:text-slate-600 underline decoration-slate-300 underline-offset-2">Tailwind CSS</a> and hosted on GitHub Pages.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
